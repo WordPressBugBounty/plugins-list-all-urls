@@ -3,12 +3,12 @@
  * Plugin Name: List all URLs
  * Plugin URI: https://jonathanbossenger.com
  * Description: Creates a page in the admin panel under Settings > List All URLs that outputs an ordered list of all of the website's published URLs.
- * Version: 1.0.2
+ * Version: 1.0.3
  * Author: Jonathan Bossenger
  * Author URI: https://jonathanbossenger.com
  * License: GPL v2 or higher
  * License URI: License URI: http://www.gnu.org/licenses/gpl-2.0.html
- * Tested up to: 6.8.3
+ * Tested up to: 7.2
  * Text Domain: list-all-urls
  */
 
